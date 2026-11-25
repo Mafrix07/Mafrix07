@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=200&section=header&text=Mafrix07&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
 <div align="center">
-  <h1>Salut 👋, je suis Mario (Mafrix07)</h1>
+  <h1>Salut 👋, je suis Mafrix07 </h1>
   <h3>Étudiant en ingénierie logicielle • Full‑Stack • Passionné d'IA</h3>
 
   <p>
