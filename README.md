@@ -1,50 +1,90 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Mario%20d'ALMEIDA&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=200&section=header&text=Mafrix07&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
 <div align="center">
-  <h1>Hi 👋, I'm Mario-Francisco M. N. d'ALMEIDA</h1>
-  <h3>🚀 Software Engineering Student | Future AI Engineer</h3>
+  <h1>Salut 👋, je suis Mafrix07 </h1>
+  <h3>Étudiant en ingénierie logicielle • Full‑Stack • Passionné d'IA</h3>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;Flutter+Developer;Python+Developer;Future+AI+Engineer;Passionate+about+Technology" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Mobile+Apps;Python+%26+Django;Java+%26+PHP;IA+%26+Générative" alt="typing" />
   </p>
 
   <p>
     <a href="https://github.com/Mafrix07">
-      <img src="https://img.shields.io/github/followers/Mafrix07?label=Followers&style=social" alt="GitHub followers" />
+      <img src="https://img.shields.io/github/followers/Mafrix07?label=Followers&style=social" alt="Followers" />
     </a>
     &nbsp;
-    <img src="https://komarev.com/ghpvc/?username=Mafrix07&color=00f7ff&label=Profile+Views&style=flat-square" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=Mafrix07&color=00f7ff&label=Vues+profil&style=flat-square" alt="Profile views" />
   </p>
 </div>
 
 ---
 
-### 🔍 About Me
+## À propos
 
-I am a passionate **Software Engineering Student** with a strong focus on **Artificial Intelligence** and **Mobile Development**. I love building efficient systems and exploring the boundaries of technology.
+Je suis étudiant en ingénierie logicielle, j'aime concevoir et développer des produits pratiques et bien pensés. J'ai un intérêt marqué pour l'intelligence artificielle, l'architecture logicielle et les applications mobiles/web.
 
-- 🎓 **Education:** Software Engineering Student & Future AI Engineer
-- 🤖 **Interests:** Deep Learning, Big Data, and Cloud Computing
-- 📱 **Expertise:** Crafting seamless mobile experiences with **Flutter**
-- 🐍 **Backend:** Scalable solutions using **Python** & **Django**
-- 💡 **Philosophy:** Philanthropist at heart, driven by a vision of excellence
-- ⚡ **Current Mission:** Integrating advanced AI into everyday applications
+- 🎓 Formation : Ingénierie Logicielle / Informatique
+- 🧩 Compétences principales : Java · Python · PHP · TypeScript · Flutter · React Native
+- 🤖 Centres d'intérêt : IA, Data, mobile & web
+- 🎯 Objectif : construire des solutions réelles et utiles
 
 ---
 
-### ⚡ Currently
+## Stack technique
 
-<div align="center">
+### Backend & IA
 
-![Learning](https://img.shields.io/badge/🧠_Learning-Machine_Learning-blueviolet?style=for-the-badge)
-![Building](https://img.shields.io/badge/🔨_Building-AI_Projects-00c4cc?style=for-the-badge)
-![Open_To](https://img.shields.io/badge/🤝_Open_To-Collaborations-brightgreen?style=for-the-badge)
+[![Backend & IA](https://skillicons.dev/icons?i=python,django,java,php,symfony,laravel&theme=dark)](https://skillicons.dev)
 
-</div>
+### Frontend & Mobile
+
+[![Frontend & Mobile](https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,reactnative&theme=dark)](https://skillicons.dev)
+
+### Bases de données & Outils
+
+[![DB & Tools](https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,git,docker,vscode,figma&theme=dark)](https://skillicons.dev)
 
 ---
 
-### 📊 My Statistics
+## Projets phares
+
+Voici quelques projets représentatifs — cliquez pour voir le code et la démo lorsque disponible.
+
+- **MAYI TOGO TOURISM** — Plateforme touristique pour le Togo (Django, Flutter, PostgreSQL, Bootstrap, Gemini API)
+  - Repos : [MAYI-TOGO-TOURISM1](https://github.com/Mafrix07/MAYI-TOGO-TOURISM1) · [MAYI](https://github.com/Mafrix07/MAYI)
+  - Focus : architecture complète, mobile + web + admin
+
+- **EduVoice AI** — Application mobile de coaching vocal assisté par IA (React Native, TypeScript, Django, Whisper, Llama)
+  - Repo : [TCCHackDefend2026_4-MATIC](https://github.com/Mafrix07/TCCHackDefend2026_4-MATIC)
+  - Focus : IA générative, feedback vocal et UX
+
+- **M-Scholaris** — Système de gestion scolaire (Java, JavaFX, PostgreSQL)
+  - Repo : [M-Scholaris](https://github.com/Mafrix07/M-Scholaris)
+  - Focus : gestion académique, notes, bulletins
+
+- **Hospital-Managment** — Gestion de clinique/hôpital (PHP, MySQL)
+  - Repo : [Hospital-Managment](https://github.com/Mafrix07/Hospital-Managment)
+  - Focus : workflows métiers, gestion patients & pharmacie
+
+- **ThesisTrack** — Gestion des soutenances (Symfony, PHP, PostgreSQL)
+  - Repo : [ThesisTrack](https://github.com/Mafrix07/ThesisTrack)
+  - Focus : organisation des soutenances, rôles, conflits
+
+---
+
+## Domaines de compétence
+
+- Développement backend robuste
+- Applications web full‑stack
+- Conception multi‑rôles & sécurité basique
+- Intégration d'APIs & services externes
+- Conception et gestion de base de données
+- Prototypage rapide & UX orientée utilisateur
+- Développement mobile cross‑platform
+
+---
+
+## Statistiques GitHub
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Mafrix07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -56,60 +96,31 @@ I am a passionate **Software Engineering Student** with a strong focus on **Arti
 
 ---
 
-### 🧰 Tech Stack
+## Repositories importants
 
-<div align="center">
-
-**Backend & AI**
-
-[![Backend & AI](https://skillicons.dev/icons?i=python,django,java,laravel&theme=dark)](https://skillicons.dev)
-
-**Mobile & Web**
-
-[![Mobile & Web](https://skillicons.dev/icons?i=flutter,dart,react,js&theme=dark)](https://skillicons.dev)
-
-**Database**
-
-[![Database](https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark)](https://skillicons.dev)
-
-**Tools**
-
-[![Tools](https://skillicons.dev/icons?i=git,docker,vscode&theme=dark)](https://skillicons.dev)
-
-</div>
+- [MAYI-TOGO-TOURISM1](https://github.com/Mafrix07/MAYI-TOGO-TOURISM1)
+- [TCCHackDefend2026_4-MATIC](https://github.com/Mafrix07/TCCHackDefend2026_4-MATIC)
+- [M-Scholaris](https://github.com/Mafrix07/M-Scholaris)
+- [Hospital-Managment](https://github.com/Mafrix07/Hospital-Managment)
+- [ThesisTrack](https://github.com/Mafrix07/ThesisTrack)
+- [EmailSender](https://github.com/Mafrix07/EmailSender)
+- [Entr-Aide-](https://github.com/Mafrix07/Entr-Aide-)
+- [Moi](https://github.com/Mafrix07/Moi)
 
 ---
 
-### 📂 Featured Projects
+## Ouvert aux opportunités
 
-<div align="center">
+Je suis ouvert aux collaborations, stages, missions freelance et échanges autour du développement logiciel et de l'IA.
 
-| Project | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **📚 Mediatheque** | Library management system with GUI. | `Python` `Tkinter` `MySQL` | [View](https://github.com/Mafrix07) |
-| **📱 Student Notes** | Management system for notes & schedules with GUI. | `Java` `JavaFX` `PostgreSQL` | [View](https://github.com/Mafrix07/M-Scholaris) |
-| **🤖 AI Assistant** | Intelligent chatbot with API. | `Python` `CustomTkinter` | [View](https://github.com/Mafrix07) |
-
-</div>
-
----
-
-### 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mario-d-almeida-6451aa346">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:mariodalmeida24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+- ✉️ Email : mariodalmeida24@gmail.com
+- 💼 LinkedIn : https://www.linkedin.com/in/mario-d-almeida-6451aa346
+- 🌍 GitHub : https://github.com/Mafrix07
 
 ---
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote banner" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=120&section=footer" />
