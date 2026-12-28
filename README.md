@@ -1,19 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Mario%20d'ALMEIDA&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Mario%20d'ALMEIDA&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Header" width="100%" />
 
 <div align="center">
   <h1>Hi 👋, I'm Mario-Francisco M. N. d'ALMEIDA</h1>
   <h3>🚀 Software Engineering Student | Future AI Engineer</h3>
 
   <p>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;Flutter+Developer;Python+Developer;Future+AI+Engineer;Passionate+about+Technology" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;Flutter+Developer;Python+Developer;Future+AI+Engineer;Passionate+about+Technology" alt="Typing SVG" />
   </p>
 
   <p>
     <a href="https://github.com/Mafrix07">
-      <img src="https://img.shields.io/github/followers/Mafrix07?label=Followers&style=social" />
+      <img src="https://img.shields.io/github/followers/Mafrix07?label=Followers&style=social" alt="GitHub followers" />
     </a>
     &nbsp;
-    <img src="https://komarev.com/ghpvc/?username=Mafrix07&color=00f7ff&label=Profile+Views&style=flat-square" />
+    <img src="https://komarev.com/ghpvc/?username=Mafrix07&color=00f7ff&label=Profile+Views&style=flat-square" alt="Profile views" />
   </p>
 </div>
 
@@ -44,39 +44,11 @@ I am a passionate **Software Engineering Student** with a strong focus on **Arti
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Mafrix07&theme=tokyonight&no-bg=true&column=7" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
 ### 📊 My Statistics
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Mafrix07&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats" height="180" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mafrix07&layout=compact&theme=tokyonight&hide=html,css&hide_border=true" alt="Top Languages" height="180" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mafrix07&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### 📈 Activity Graph
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Mafrix07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mafrix07&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
@@ -90,19 +62,19 @@ I am a passionate **Software Engineering Student** with a strong focus on **Arti
 
 **Backend & AI**
 
-[![My Skills](https://skillicons.dev/icons?i=python,django,java,laravel&theme=dark)](https://skillicons.dev)
+[![Backend & AI](https://skillicons.dev/icons?i=python,django,java,laravel&theme=dark)](https://skillicons.dev)
 
 **Mobile & Web**
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,react,js&theme=dark)](https://skillicons.dev)
+[![Mobile & Web](https://skillicons.dev/icons?i=flutter,dart,react,js&theme=dark)](https://skillicons.dev)
 
 **Database**
 
-[![My Skills](https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark)](https://skillicons.dev)
+[![Database](https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark)](https://skillicons.dev)
 
 **Tools**
 
-[![My Skills](https://skillicons.dev/icons?i=git,docker,vscode&theme=dark)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,docker,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -115,7 +87,7 @@ I am a passionate **Software Engineering Student** with a strong focus on **Arti
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **📚 Mediatheque** | Library management system with GUI. | `Python` `Tkinter` `MySQL` | [View](https://github.com/Mafrix07) |
-| **📱 Student Notes** | management's system for notes & schedules with GUI. | `Java FX` `JAVA` `PostgreSQL` | [View]([https://github.com/Mafrix07](https://github.com/Mafrix07/M-Scholaris.git)) |
+| **📱 Student Notes** | Management system for notes & schedules with GUI. | `Java` `JavaFX` `PostgreSQL` | [View](https://github.com/Mafrix07/M-Scholaris) |
 | **🤖 AI Assistant** | Intelligent chatbot with API. | `Python` `CustomTkinter` | [View](https://github.com/Mafrix07) |
 
 </div>
@@ -126,18 +98,18 @@ I am a passionate **Software Engineering Student** with a strong focus on **Arti
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mario-d-almeida-6451aa346">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:mariodalmeida24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 ---
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer" alt="Footer" width="100%" />
