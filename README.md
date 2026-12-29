@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salut 👋, je suis Mafrix07
+#  Mario-Francisco d'ALMEIDA
 
 **Étudiant en ingénierie logicielle • Full‑Stack • Passionné d'IA**
 
